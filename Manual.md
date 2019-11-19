@@ -9,10 +9,10 @@ to seek out and destroy the fleet of Klingon warships which are menacing
 the United Federation of Planets.
 ```
   Symbology on your sensor screen is as follows:
-    <*> = Your starship's position
-    +K+ = Klingon battlecruiser
-    >!< = Federation starbase (Refuel/Repair/Re-Arm here)
-     *  = Star
+-O- = Your starship's position
+>!< = Klingon battlecruiser
+<O> = Federation starbase (Refuel/Repair/Re-Arm here)
+ *  = Star 
 ```
   A condensed 'Status Report' will also be presented
 
